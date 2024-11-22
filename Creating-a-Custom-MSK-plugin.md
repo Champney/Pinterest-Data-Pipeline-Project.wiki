@@ -19,6 +19,7 @@ One part of a plugin-connector pair, a custom MSK plugin is useful when planning
   aws s3 cp ./confluentinc-kafka-connect-s3-10.0.3.zip s3://<s3-bucket-name>/kafka-connect-s3
   ```
   Check the S3 bucket, there should be a new file called `kafka-connect-s3`
+## Step 3: Create the connector
 - Open the MSK console, select 'Custom plugins' under the 'MSK Connect' section on the LHS
 - Select 'Create custom plugin'
 - Select the relevant S3 bucket from the list
