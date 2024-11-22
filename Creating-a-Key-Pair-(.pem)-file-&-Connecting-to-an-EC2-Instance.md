@@ -1,4 +1,6 @@
-### A Key Pair file is a .pem file created locally that will be used to connect to the EC2 instance 
+A Key Pair file is a .pem file created locally that will be used to connect to the EC2 instance 
+
+
 ## Creating the Key Pair file
 ### Step 1
 
