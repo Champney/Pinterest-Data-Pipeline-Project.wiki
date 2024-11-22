@@ -43,7 +43,7 @@ This is a necessary prerequisite to enable integration with the MSK cluster
   nano ~/.bashrc
   ```
   - Add  `export CLASSPATH = /home/path/to/kafka/directory/libs/aws-msk-iam-auth-1.1.5-all.jar` to the end of the `bashrc` file
-### Create Topics with Kafka
+## Create Topics with Kafka
 With Kafka correctly configured, you will need to add a topic for each stream of data
 - For this data, there are three topics required, `pin`, `geo` and `user` 
 - To create a Kafka topic:
