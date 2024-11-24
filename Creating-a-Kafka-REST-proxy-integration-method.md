@@ -1,1 +1,0 @@
-## Creating a Kafka REST proxy integration method
