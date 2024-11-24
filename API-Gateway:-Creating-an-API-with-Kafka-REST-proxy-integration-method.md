@@ -46,3 +46,9 @@ This is necessary to ensure that messages are consumed in MSK
   ```
   kafka-rest.properties
   ```
+
+### To start the proxy
+From the confluent `/bin` directory, run:
+```
+./kafka-rest-start /home/ec2-user/confluent-7.2.0/etc/kafka-rest/kafka-rest.properties
+```
